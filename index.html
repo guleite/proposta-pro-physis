@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pró Physis — Fisioterapia e Estética Avançada em Brasília</title>
+  <meta name="description" content="Há 20 anos em Brasília. Fisioterapia na clínica e em domicílio, estética avançada facial e corporal e equipe multidisciplinar na Asa Norte. Aceitamos convênios.">
+  <meta name="theme-color" content="#0A3D3B">
+  <meta property="og:title" content="Pró Physis — Reabilitar. Realçar.">
+  <meta property="og:description" content="Fisioterapia, estética avançada e equipe multidisciplinar. 20 anos cuidando de Brasília.">
+  <meta property="og:image" content="assets/img/hero-estetica.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A3D3B'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23F3E44A'/%3E%3Cg stroke='%23F3E44A' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M32 8v8M32 48v8M8 32h8M48 32h8M15 15l6 6M43 43l6 6M15 49l6-6M43 21l6-6'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-fisio.jpg">
+  <link rel="preload" as="image" href="assets/img/hero-estetica.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="intro" aria-hidden="true">
+  <div class="intro__sun">
+    <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="16"/><g class="rays"><path d="M50 10v14M50 76v14M10 50h14M76 50h14M21.7 21.7l9.9 9.9M68.4 68.4l9.9 9.9M21.7 78.3l9.9-9.9M68.4 31.6l9.9-9.9"/></g></svg>
+  </div>
+  <p class="intro__word"><span>pró</span>physis</p>
+  <p class="intro__years">2005 — 2025</p>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="top" id="top">
+  <a href="#inicio" class="brand" aria-label="Pró Physis — início">
+    <svg class="brand__sun" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="16"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M21.7 21.7l9.9 9.9M68.4 68.4l9.9 9.9M21.7 78.3l9.9-9.9M68.4 31.6l9.9-9.9"/></svg>
+    <span class="brand__word"><span>pró</span>physis</span>
+    <span class="brand__seal">20 anos</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#mapa">Mapa do cuidado</a>
+    <a href="#estetica">Estética</a>
+    <a href="#fisioterapia">Fisioterapia</a>
+    <a href="#domiciliar">Domiciliar</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <button class="btn btn--sun top__cta" data-open-form>
+    <span>Agendar avaliação</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </button>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<div class="drawer" aria-hidden="true">
+  <nav>
+    <a href="#mapa">Mapa do cuidado</a>
+    <a href="#estetica">Estética avançada</a>
+    <a href="#fisioterapia">Fisioterapia</a>
+    <a href="#domiciliar">Atendimento domiciliar</a>
+    <a href="#equipe">Equipe multidisciplinar</a>
+    <a href="#historia">20 anos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <button class="btn btn--sun" data-open-form>Agendar pelo WhatsApp</button>
+</div>
+
+<main>
+
+<!-- ============ HERO — DIVISOR ARRASTÁVEL ============ -->
+<section class="hero" id="inicio" aria-label="Fisioterapia e estética">
+  <h1 class="sr-only">Pró Physis — Fisioterapia e Estética Avançada em Brasília</h1>
+  <div class="hero__stage" style="--pos:50%">
+    <div class="hero__layer hero__layer--fisio">
+      <img src="assets/img/hero-fisio.jpg" alt="Fisioterapeuta realizando mobilização em paciente" fetchpriority="high">
+      <div class="hero__copy hero__copy--left">
+        <p class="eyebrow">Fisioterapia · Reabilitação</p>
+        <p class="hero__word">Reabilitar<i>.</i></p>
+        <p class="hero__lead">Ortopédica, RPG, pélvica e pré e pós-operatório. Na clínica ou na sua casa, pelo convênio.</p>
+      </div>
+    </div>
+    <div class="hero__layer hero__layer--est">
+      <img src="assets/img/hero-estetica.jpg" alt="Paciente recebendo procedimento de estética facial">
+      <div class="hero__copy hero__copy--right">
+        <p class="eyebrow">Estética avançada · Facial e corporal</p>
+        <p class="hero__word">Realçar<i>.</i></p>
+        <p class="hero__lead">Toxina botulínica, bioestimuladores, harmonização, microagulhamento e protocolos corporais.</p>
+      </div>
+    </div>
+    <div class="hero__handle" role="slider" tabindex="0" aria-label="Arraste para comparar fisioterapia e estética" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+      <span class="hero__line"></span>
+      <span class="hero__knob">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+      </span>
+      <span class="hero__hint">arraste</span>
+    </div>
+  </div>
+
+
+  <div class="hero__base">
+  <div class="hero__switch" role="tablist" aria-label="Escolha um caminho">
+    <button role="tab" data-side="fisio" aria-selected="true">Reabilitar</button>
+    <button role="tab" data-side="est" aria-selected="false">Realçar</button>
+  </div>
+    <p class="hero__claim">Duas formas de cuidar. <em>Uma só essência.</em></p>
+    <div class="hero__actions">
+      <button class="btn btn--sun" data-open-form>
+        <span>Quero ser atendido</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <a href="#mapa" class="btn btn--ghost"><span>Descobrir meu cuidado</span></a>
+    </div>
+    <p class="hero__since">Desde 2005 · Asa Norte, Brasília · Aceitamos convênios</p>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon__track">
+    <span>Fisioterapia ortopédica</span><b>✦</b><span>RPG</span><b>✦</b><span>Fisioterapia pélvica</span><b>✦</b><span>Atendimento domiciliar</span><b>✦</b><span>Toxina botulínica</span><b>✦</b><span>Bioestimulador</span><b>✦</b><span>Microagulhamento</span><b>✦</b><span>Harmonização facial</span><b>✦</b><span>Massagens</span><b>✦</b><span>Fonoaudiologia</span><b>✦</b><span>Nutrição</span><b>✦</b><span>Psicologia</span><b>✦</b>
+    <span>Fisioterapia ortopédica</span><b>✦</b><span>RPG</span><b>✦</b><span>Fisioterapia pélvica</span><b>✦</b><span>Atendimento domiciliar</span><b>✦</b><span>Toxina botulínica</span><b>✦</b><span>Bioestimulador</span><b>✦</b><span>Microagulhamento</span><b>✦</b><span>Harmonização facial</span><b>✦</b><span>Massagens</span><b>✦</b><span>Fonoaudiologia</span><b>✦</b><span>Nutrição</span><b>✦</b><span>Psicologia</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="essence" id="essencia">
+  <p class="kicker"><span>01</span> Essência</p>
+  <p class="essence__text" data-words>Physis, em grego, é a força natural que faz tudo crescer, se refazer e florescer. Há vinte anos é isso que fazemos em Brasília: devolver ao corpo o movimento — e à pele, a luz que já é sua.</p>
+  <div class="facts">
+    <div class="fact"><strong><span data-count="20">0</span></strong><p>anos de história, desde 2005</p></div>
+    <div class="fact"><strong><span data-count="4.6" data-decimals="1">0</span><small>★</small></strong><p>nota no Google, com 62 avaliações</p></div>
+    <div class="fact"><strong><span data-count="6">0</span></strong><p>áreas da saúde sob o mesmo teto</p></div>
+    <div class="fact"><strong>DF<small>+</small></strong><p>atendimento domiciliar em todo o DF e entorno</p></div>
+  </div>
+</section>
+
+<!-- ============ MAPA DO CUIDADO ============ -->
+<section class="map" id="mapa">
+  <div class="map__head">
+    <p class="kicker kicker--light"><span>02</span> Mapa do cuidado</p>
+    <h2>Onde você quer sentir <em>a diferença?</em></h2>
+    <p class="map__sub">Toque em um ponto. Mostramos como tratamos aquela região — e quem da equipe cuida de você.</p>
+    <div class="map__toggle" role="tablist">
+      <button role="tab" aria-selected="true" data-map="corpo">Corpo <small>Fisioterapia</small></button>
+      <button role="tab" aria-selected="false" data-map="rosto">Rosto <small>Estética</small></button>
+      <span class="map__pill"></span>
+    </div>
+  </div>
+
+  <div class="map__stage">
+    <div class="map__figure">
+      <!-- corpo -->
+      <div class="figure figure--corpo is-active" data-figure="corpo">
+        <svg class="body" viewBox="0 0 200 460" aria-hidden="true">
+          <defs>
+            <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1EB2AD" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#1EB2AD" stop-opacity=".08"/>
+            </linearGradient>
+          </defs>
+          <g class="body__grid">
+            <path d="M0 60H200M0 120H200M0 180H200M0 240H200M0 300H200M0 360H200M0 420H200"/>
+          </g>
+          <circle class="body__part" cx="100" cy="36" r="25"/>
+          <path id="halfBody" class="body__part" d="M100 64 L110 64 C111 74 112 80 118 84 C130 88 142 90 150 96 C158 102 160 112 160 122 L164 170 C166 190 170 210 172 232 C174 244 176 252 174 262 C172 270 164 268 164 260 L160 236 C156 216 152 196 150 180 L146 140 C144 132 142 128 140 128 C140 150 138 172 136 190 C136 204 140 214 142 226 C144 246 142 266 138 290 C134 316 132 336 132 352 C132 372 130 396 126 420 C124 432 126 440 130 446 C132 452 120 454 110 452 L108 440 C110 420 110 398 110 380 C110 366 110 356 110 348 C108 320 106 300 102 278 L100 270 Z"/>
+          <use href="#halfBody" transform="translate(200,0) scale(-1,1)"/>
+          <path class="body__spine" d="M100 70 V265"/>
+        </svg>
+        <button class="spot" style="--x:50%;--y:16%" data-spot="cervical" aria-label="Cervical e postura"><span></span></button>
+        <button class="spot" style="--x:75%;--y:21.5%" data-spot="ombro" aria-label="Ombro"><span></span></button>
+        <button class="spot" style="--x:50%;--y:42%" data-spot="lombar" aria-label="Coluna lombar"><span></span></button>
+        <button class="spot" style="--x:50%;--y:56%" data-spot="pelve" aria-label="Pelve"><span></span></button>
+        <button class="spot" style="--x:39.5%;--y:76%" data-spot="joelho" aria-label="Joelho"><span></span></button>
+      </div>
+      <!-- rosto -->
+      <div class="figure figure--rosto" data-figure="rosto">
+        <img src="assets/img/face.jpg" alt="Rosto feminino em close" loading="lazy">
+        <button class="spot" style="--x:50%;--y:38%" data-spot="testa" aria-label="Testa"><span></span></button>
+        <button class="spot" style="--x:31%;--y:60%" data-spot="bochecha" aria-label="Bochechas e pele"><span></span></button>
+        <button class="spot" style="--x:52%;--y:73.5%" data-spot="labios" aria-label="Lábios"><span></span></button>
+        <button class="spot" style="--x:73%;--y:69%" data-spot="contorno" aria-label="Contorno facial"><span></span></button>
+      </div>
+    </div>
+
+    <article class="map__card" aria-live="polite">
+      <p class="map__index"><span class="map__num">01</span> / <span class="map__total">05</span></p>
+      <p class="map__area">Cervical &amp; postura</p>
+      <h3 class="map__title">RPG — Reeducação Postural Global</h3>
+      <p class="map__desc">Para tensão no pescoço, dor de cabeça tensional e a postura cobrada por horas de tela.</p>
+      <ul class="map__list"></ul>
+      <button class="btn btn--sun map__cta" data-open-form data-pre="">
+        <span>Quero avaliar isto</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <div class="map__nav">
+        <button class="map__prev" aria-label="Ponto anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="map__next" aria-label="Próximo ponto"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ESTÉTICA — GALERIA HORIZONTAL ============ -->
+<section class="aesth" id="estetica">
+  <div class="aesth__pin">
+    <div class="aesth__track">
+      <div class="aesth__intro">
+        <p class="kicker"><span>03</span> Estética avançada</p>
+        <h2>Beleza com <em>olhar clínico.</em></h2>
+        <p>Estética facial e corporal para homens e mulheres, com protocolo individualizado e a segurança de quem nasceu da saúde.</p>
+        <p class="aesth__hint"><span></span> <em class="hint-d">role para percorrer</em><em class="hint-m">deslize para o lado</em></p>
+      </div>
+
+      <article class="panel">
+        <figure><img src="assets/img/est-botox.jpg" alt="Aplicação de toxina botulínica" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">01</span><h3>Toxina botulínica</h3><p>Suaviza linhas de expressão da testa, glabela e olhos, preservando a naturalidade do seu sorriso.</p><ul><li>Rugas dinâmicas</li><li>Prevenção</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-harmonizacao.jpg" alt="Procedimento de harmonização facial" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">02</span><h3>Harmonização facial</h3><p>Equilíbrio de proporções — mento, mandíbula e maçãs — planejado a partir da sua anatomia.</p><ul><li>Contorno</li><li>Proporção</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-tecnologia.jpg" alt="Tratamento facial com tecnologia" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">03</span><h3>Bioestimulador de colágeno</h3><p>Estimula o próprio colágeno para devolver firmeza e sustentação de forma gradual.</p><ul><li>Flacidez</li><li>Firmeza</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-labios.jpg" alt="Lábios hidratados e definidos" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">04</span><h3>Lábios</h3><p>Preenchimento e hidratação labial com contorno delicado e volume na medida certa.</p><ul><li>Contorno</li><li>Hidratação</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-micro.jpg" alt="Microagulhamento facial" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">05</span><h3>Microagulhamento</h3><p>Renovação da pele para textura, manchas, poros e cicatrizes de acne.</p><ul><li>Textura</li><li>Cicatrizes</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-limpeza.jpg" alt="Limpeza de pele profunda" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">06</span><h3>Limpeza de pele</h3><p>Higienização profunda, extração e hidratação — o ponto de partida de toda pele saudável.</p><ul><li>Oleosidade</li><li>Viço</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-corporal.jpg" alt="Tratamento estético corporal" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">07</span><h3>Estética corporal</h3><p>Aparelhos e protocolos para gordura localizada, flacidez, celulite e contorno.</p><ul><li>Contorno</li><li>Aparelhos</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-massagem.jpg" alt="Massagem com pedras quentes" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">08</span><h3>Massagens</h3><p>Relaxante, modeladora e drenagem linfática — pausa e resultado no mesmo cuidado.</p><ul><li>Drenagem</li><li>Relaxamento</li></ul></div>
+      </article>
+      <article class="panel">
+        <figure><img src="assets/img/est-posop.jpg" alt="Drenagem pós-operatória" loading="lazy"></figure>
+        <div class="panel__txt"><span class="panel__n">09</span><h3>Pré e pós-operatório</h3><p>Drenagem e cuidados especializados para preparar e acelerar a recuperação da cirurgia plástica.</p><ul><li>Edema</li><li>Fibrose</li></ul></div>
+      </article>
+
+      <div class="aesth__end">
+        <p>Seu protocolo começa com uma avaliação.</p>
+        <button class="btn btn--ink" data-open-form data-pre="estetica-facial"><span>Avaliar minha pele</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="aesth__bar"><span></span></div>
+  </div>
+</section>
+
+<!-- ============ FISIOTERAPIA — ÍNDICE ============ -->
+<section class="physio" id="fisioterapia">
+  <div class="physio__head">
+    <p class="kicker"><span>04</span> Fisioterapia ambulatorial</p>
+    <h2>Ciência a favor <em>do seu movimento.</em></h2>
+    <p>Protocolos baseados em evidência e uma equipe que acompanha cada sessão de perto — para você voltar a fazer o que gosta, sem dor.</p>
+  </div>
+
+  <ol class="index">
+    <li class="index__row" data-img="assets/img/fis-ortopedica.jpg">
+      <button class="index__btn" aria-expanded="false"><span class="index__n">i.</span><span class="index__t">Ortopédica &amp; traumatológica</span><span class="index__plus"></span></button>
+      <div class="index__body"><div><img src="assets/img/fis-ortopedica.jpg" alt="Avaliação ortopédica de joelho" loading="lazy"><p>Entorses, fraturas, tendinites, bursites e lesões musculares. Avaliação funcional, terapia manual e exercícios terapêuticos para recuperar força e amplitude.</p></div></div>
+    </li>
+    <li class="index__row" data-img="assets/img/fis-rpg.jpg">
+      <button class="index__btn" aria-expanded="false"><span class="index__n">ii.</span><span class="index__t">RPG — Reeducação Postural Global</span><span class="index__plus"></span></button>
+      <div class="index__body"><div><img src="assets/img/fis-rpg.jpg" alt="Sessão de reeducação postural" loading="lazy"><p>Trata a origem das dores posturais com posturas ativas e alongamento global. Indicada para escoliose, hérnias, cervicalgia e tensão crônica.</p></div></div>
+    </li>
+    <li class="index__row" data-img="assets/img/fis-pelvica.jpg">
+      <button class="index__btn" aria-expanded="false"><span class="index__n">iii.</span><span class="index__t">Fisioterapia pélvica</span><span class="index__plus"></span></button>
+      <div class="index__body"><div><img src="assets/img/fis-pelvica.jpg" alt="Fisioterapia da região pélvica" loading="lazy"><p>Incontinência urinária, preparo e recuperação pós-parto, dor pélvica e saúde íntima — com acolhimento, privacidade e sigilo.</p></div></div>
+    </li>
+    <li class="index__row" data-img="assets/img/fis-alongamento.jpg">
+      <button class="index__btn" aria-expanded="false"><span class="index__n">iv.</span><span class="index__t">Pré e pós-operatório</span><span class="index__plus"></span></button>
+      <div class="index__body"><div><img src="assets/img/fis-alongamento.jpg" alt="Reabilitação pós-cirúrgica" loading="lazy"><p>Preparo para a cirurgia e reabilitação depois dela: joelho, ombro, coluna e quadril, com metas claras a cada fase.</p></div></div>
+    </li>
+    <li class="index__row" data-img="assets/img/fis-ombro.jpg">
+      <button class="index__btn" aria-expanded="false"><span class="index__n">v.</span><span class="index__t">Coluna &amp; dor crônica</span><span class="index__plus"></span></button>
+      <div class="index__body"><div><img src="assets/img/fis-ombro.jpg" alt="Terapia manual no ombro" loading="lazy"><p>Lombalgia, ciatalgia e dores persistentes tratadas com terapia manual, educação em dor e exercício orientado.</p></div></div>
+    </li>
+    <li class="index__row" data-img="assets/img/fis-pilates.jpg">
+      <button class="index__btn" aria-expanded="false"><span class="index__n">vi.</span><span class="index__t">Prevenção &amp; condicionamento</span><span class="index__plus"></span></button>
+      <div class="index__body"><div><img src="assets/img/fis-pilates.jpg" alt="Exercício de fortalecimento" loading="lazy"><p>Planos de acompanhamento para fortalecer, prevenir recaídas e manter o corpo em dia depois da alta.</p></div></div>
+    </li>
+  </ol>
+  <div class="physio__float" aria-hidden="true"><img src="" alt=""></div>
+
+  <div class="physio__foot">
+    <p>Atendimento pelo <strong>plano de saúde</strong> ou particular.</p>
+    <button class="btn btn--ink" data-open-form data-pre="fisio-clinica"><span>Agendar fisioterapia</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+
+<!-- ============ DOMICILIAR — RADAR ============ -->
+<section class="home" id="domiciliar">
+  <img class="home__bg" src="assets/img/domiciliar.jpg" alt="" loading="lazy" aria-hidden="true">
+  <div class="home__grid">
+    <div class="home__txt">
+      <p class="kicker kicker--light"><span>05</span> Atendimento domiciliar</p>
+      <h2>Quando você não pode vir, <em>a clínica vai.</em></h2>
+      <p>Para quem está acamado, em recuperação ou com dificuldade de locomoção: nossos fisioterapeutas atendem no conforto do seu lar, em todo o DF e entorno.</p>
+      <ul class="home__list">
+        <li><b>01</b> Pacientes acamados e idosos</li>
+        <li><b>02</b> Pós-operatório e pós-internação</li>
+        <li><b>03</b> Reabilitação neurológica e motora</li>
+        <li><b>04</b> Aceitamos convênios</li>
+      </ul>
+      <button class="btn btn--sun" data-open-form data-pre="fisio-domiciliar"><span>Solicitar visita</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="radar" aria-label="Regiões atendidas no Distrito Federal">
+      <div class="radar__rings"><i></i><i></i><i></i><i></i></div>
+      <div class="radar__sweep"></div>
+      <div class="radar__core"><span>Pró Physis</span><small>Asa Norte</small></div>
+      <span class="radar__dot" style="--a:-60deg;--r:24%">Lago Norte</span>
+      <span class="radar__dot" style="--a:150deg;--r:20%">Asa Sul</span>
+      <span class="radar__dot" style="--a:110deg;--r:34%">Lago Sul</span>
+      <span class="radar__dot" style="--a:200deg;--r:28%">Sudoeste</span>
+      <span class="radar__dot" style="--a:215deg;--r:40%">Guará</span>
+      <span class="radar__dot" style="--a:235deg;--r:44%">Águas Claras</span>
+      <span class="radar__dot" style="--a:250deg;--r:47%">Taguatinga</span>
+      <span class="radar__dot" style="--a:-20deg;--r:44%">Sobradinho</span>
+      <span class="radar__dot" style="--a:170deg;--r:46%">Gama</span>
+      <span class="radar__dot" style="--a:40deg;--r:45%">Paranoá</span>
+    </div>
+    <p class="radar__legend">Asa Norte · Asa Sul · Lago Norte · Lago Sul · Sudoeste · Guará · Águas Claras · Taguatinga · Sobradinho · Gama · Paranoá <b>e entorno</b></p>
+  </div>
+</section>
+
+<!-- ============ EQUIPE — ÓRBITA ============ -->
+<section class="orbit" id="equipe">
+  <div class="orbit__head">
+    <p class="kicker"><span>06</span> Equipe multidisciplinar</p>
+    <h2>Uma equipe inteira, <em>orbitando você.</em></h2>
+    <p>Fisioterapeutas, fonoaudiólogos, nutricionistas, psicólogos, terapeutas ocupacionais e esteticistas conversando sobre o mesmo paciente.</p>
+  </div>
+  <div class="orbit__wrap">
+    <div class="orbit__system">
+      <div class="orbit__ring orbit__ring--a"></div>
+      <div class="orbit__ring orbit__ring--b"></div>
+      <div class="orbit__spin">
+        <button class="planet is-active" style="--i:0" data-k="0"><span>Fisioterapia</span></button>
+        <button class="planet" style="--i:1" data-k="1"><span>Estética</span></button>
+        <button class="planet" style="--i:2" data-k="2"><span>Fonoaudiologia</span></button>
+        <button class="planet" style="--i:3" data-k="3"><span>Nutrição</span></button>
+        <button class="planet" style="--i:4" data-k="4"><span>Psicologia</span></button>
+        <button class="planet" style="--i:5" data-k="5"><span>Terapia ocupacional</span></button>
+      </div>
+      <div class="orbit__center">
+        <p class="orbit__you">você</p>
+        <p class="orbit__desc">Movimento, dor e reabilitação — na clínica ou em casa.</p>
+      </div>
+    </div>
+    <ul class="orbit__mobile">
+      <li><b>Fisioterapia</b> Movimento, dor e reabilitação — na clínica ou em casa.</li>
+      <li><b>Estética</b> Facial e corporal, para homens e mulheres.</li>
+      <li><b>Fonoaudiologia</b> Voz, fala, deglutição e linguagem.</li>
+      <li><b>Nutrição</b> Alimentação que acompanha seu tratamento e seus objetivos.</li>
+      <li><b>Psicologia</b> Escuta e suporte emocional em cada fase.</li>
+      <li><b>Terapia ocupacional</b> Autonomia para as atividades do dia a dia.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 20 ANOS ============ -->
+<section class="years" id="historia">
+  <div class="years__num" aria-hidden="true">
+    <span class="years__twenty">20</span>
+    <span class="years__label">anos</span>
+  </div>
+  <div class="years__body">
+    <p class="kicker"><span>07</span> Nossa história</p>
+    <h2>Duas décadas de <em>confiança</em> em Brasília.</h2>
+    <ol class="line">
+      <li><b>2005</b><p>A Pró Physis abre as portas no Setor Hospitalar Norte, com foco em fisioterapia de excelência.</p></li>
+      <li><b>Crescer</b><p>A clínica se torna multidisciplinar: fono, nutrição, psicologia e terapia ocupacional passam a cuidar junto.</p></li>
+      <li><b>Ir até você</b><p>Nasce o atendimento domiciliar pelo convênio, levando reabilitação a todo o DF e entorno.</p></li>
+      <li><b>Realçar</b><p>A estética avançada ganha casa própria, com tecnologia e protocolos faciais e corporais.</p></li>
+      <li><b>2025</b><p>Vinte anos depois, a mesma promessa: ajudar as pessoas a viverem o seu melhor.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTOS — DECK ============ -->
+<section class="voices" id="depoimentos">
+  <div class="voices__score">
+    <p class="kicker kicker--light"><span>08</span> Depoimentos</p>
+    <p class="voices__big">4,6</p>
+    <p class="voices__stars" aria-label="4,6 de 5 estrelas">★★★★★</p>
+    <p class="voices__count">62 avaliações no Google</p>
+    <p class="voices__tip">Arraste o cartão para o lado →</p>
+  </div>
+  <div class="deck" aria-live="polite">
+    <article class="card"><p>“Fiz meu tratamento de fisioterapia pélvica e não tenho palavras pra agradecer o tanto que me ajudou! Excelente profissional, muito atenciosa, e as meninas da recepção são muito educadas.”</p><footer><b>Cimeia C.</b><span>Fisioterapia pélvica</span></footer></article>
+    <article class="card"><p>“Fui atendida no RPG, sempre muito atenciosa e pontual. Na recepção fui muito bem recebida, local aconchegante, organizado — e o cafezinho também muito bom.”</p><footer><b>Aycianne O.</b><span>RPG</span></footer></article>
+    <article class="card"><p>“Profissionais incríveis e de alta excelência, tanto na recepção como a equipe técnica. Indico de olhos fechados, sem contar que atende diversos convênios.”</p><footer><b>Natália V.</b><span>Convênio</span></footer></article>
+    <article class="card"><p>“Excelente clínica de fisioterapia e estética. Profissionais qualificadíssimos.”</p><footer><b>Kamila F.</b><span>Fisioterapia &amp; estética</span></footer></article>
+    <article class="card"><p>“Clínica muito limpa e organizada, as recepcionistas são muito simpáticas e os profissionais são diferenciados. Super recomendo.”</p><footer><b>Paciente Google</b><span>Avaliação 5★</span></footer></article>
+  </div>
+  <div class="deck__ctrl">
+    <button class="deck__prev" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <span class="deck__count"><b>1</b> / 5</span>
+    <button class="deck__next" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="call">
+  <div class="call__sun" aria-hidden="true"></div>
+  <p class="kicker"><span>09</span> Próximo passo</p>
+  <h2>Seu cuidado começa <em>com uma conversa.</em></h2>
+  <p>Responda quatro perguntas rápidas e fale direto com a nossa recepção pelo WhatsApp.</p>
+  <button class="btn btn--ink btn--lg" data-open-form><span>Começar agora</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="visit" id="contato">
+  <div class="visit__info">
+    <p class="kicker kicker--light"><span>10</span> Contato &amp; localização</p>
+    <h2>Ed. Multiclínicas, <em>Asa Norte.</em></h2>
+    <address>SHLN Bloco J, Ed. Multiclínicas, Sala 113<br>Setor Hospitalar Norte — Asa Norte<br>Brasília — DF, 70770-550</address>
+    <div class="visit__rows">
+      <a href="https://wa.me/5561982510044" target="_blank" rel="noopener"><small>WhatsApp</small>(61) 98251-0044</a>
+      <a href="tel:+556132726107"><small>Telefone</small>(61) 3272-6107</a>
+      <a href="https://www.instagram.com/prophysisestetica" target="_blank" rel="noopener"><small>Estética</small>@prophysisestetica</a>
+      <a href="https://www.instagram.com/prophysis" target="_blank" rel="noopener"><small>Clínica</small>@prophysis</a>
+    </div>
+    <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Ed.+Multicl%C3%ADnicas+SHLN+Bloco+J+Bras%C3%ADlia" target="_blank" rel="noopener"><span>Abrir no mapa</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+  </div>
+  <div class="visit__map">
+    <iframe title="Mapa — Pró Physis, Asa Norte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=SHLN+Bloco+J+Ed.+Multicl%C3%ADnicas+Asa+Norte+Bras%C3%ADlia&output=embed"></iframe>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <a href="#inicio" class="brand brand--foot" aria-label="Voltar ao início">
+    <svg class="brand__sun" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="16"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M21.7 21.7l9.9 9.9M68.4 68.4l9.9 9.9M21.7 78.3l9.9-9.9M68.4 31.6l9.9-9.9"/></svg>
+    <span class="brand__word"><span>pró</span>physis</span>
+  </a>
+  <p>Clínica multidisciplinar de saúde e estética · Brasília — DF · desde 2005</p>
+  <p class="foot__copy">© 2026 Pró Physis. Todos os direitos reservados.</p>
+</footer>
+
+<!-- ============ BOTÃO FLUTUANTE ============ -->
+<button class="wa-float" data-open-form aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 01-1.7-5.7C5.1 10 10 5.3 16 5.3S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4.1.9.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span>Fale conosco</span>
+</button>
+
+<!-- ============ FORMULÁRIO QUALIFICADOR ============ -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__veil" data-close></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__x" data-close aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal__top">
+      <p class="modal__brand"><svg class="brand__sun" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="16"/><path d="M50 10v14M50 76v14M10 50h14M76 50h14M21.7 21.7l9.9 9.9M68.4 68.4l9.9 9.9M21.7 78.3l9.9-9.9M68.4 31.6l9.9-9.9"/></svg> Pró Physis · Atendimento</p>
+      <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+
+    <form class="qform" novalidate>
+      <!-- passo 1 -->
+      <fieldset class="qstep is-on" data-step="1">
+        <legend id="modalTitle"><small>Passo 1 de 4</small>Que tipo de cuidado você procura?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="area" value="fisio-clinica"><span><b>Fisioterapia na clínica</b><em>Dor, lesão, postura, RPG, pélvica</em></span></label>
+          <label class="opt"><input type="radio" name="area" value="fisio-domiciliar"><span><b>Fisioterapia em casa</b><em>Acamados ou com dificuldade de locomoção</em></span></label>
+          <label class="opt"><input type="radio" name="area" value="estetica-facial"><span><b>Estética facial</b><em>Botox, bioestimulador, harmonização, pele</em></span></label>
+          <label class="opt"><input type="radio" name="area" value="estetica-corporal"><span><b>Estética corporal &amp; massagens</b><em>Contorno, drenagem, pré e pós-operatório</em></span></label>
+          <label class="opt"><input type="radio" name="area" value="multi"><span><b>Outras especialidades</b><em>Fono, nutrição, psicologia, terapia ocupacional</em></span></label>
+        </div>
+        <p class="qerr" role="alert"></p>
+      </fieldset>
+
+      <!-- passo 2 -->
+      <fieldset class="qstep" data-step="2">
+        <legend><small>Passo 2 de 4</small><span class="q2-title">O que mais se aproxima do seu caso?</span></legend>
+        <div class="opts opts--chips" id="subOpts"></div>
+        <p class="qerr" role="alert"></p>
+      </fieldset>
+
+      <!-- passo 3 -->
+      <fieldset class="qstep" data-step="3">
+        <legend><small>Passo 3 de 4</small>Como prefere ser atendido?</legend>
+        <p class="qlabel">Forma de pagamento</p>
+        <div class="opts opts--chips">
+          <label class="chip"><input type="radio" name="pagamento" value="Convênio"><span>Convênio</span></label>
+          <label class="chip"><input type="radio" name="pagamento" value="Particular"><span>Particular</span></label>
+          <label class="chip"><input type="radio" name="pagamento" value="Ainda não sei"><span>Ainda não sei</span></label>
+        </div>
+        <div class="field field--plano">
+          <label for="plano">Qual é o seu plano? <em>(opcional)</em></label>
+          <input id="plano" name="plano" type="text" placeholder="Ex.: Amil, Bradesco, Cassi…">
+        </div>
+        <p class="qlabel">Melhor período</p>
+        <div class="opts opts--chips">
+          <label class="chip"><input type="radio" name="periodo" value="Manhã"><span>Manhã</span></label>
+          <label class="chip"><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+          <label class="chip"><input type="radio" name="periodo" value="Qualquer horário"><span>Tanto faz</span></label>
+        </div>
+        <p class="qerr" role="alert"></p>
+      </fieldset>
+
+      <!-- passo 4 -->
+      <fieldset class="qstep" data-step="4">
+        <legend><small>Passo 4 de 4</small>Para quem a recepção deve responder?</legend>
+        <div class="field">
+          <label for="nome">Seu nome</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Nome e sobrenome">
+        </div>
+        <div class="field">
+          <label for="fone">WhatsApp</label>
+          <input id="fone" name="fone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(61) 90000-0000">
+        </div>
+        <p class="qnote">Seus dados são usados apenas para o contato da clínica.</p>
+        <p class="qerr" role="alert"></p>
+      </fieldset>
+
+      <!-- sucesso -->
+      <div class="qdone" aria-live="polite">
+        <svg class="check" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M24 41l11 11 21-23"/></svg>
+        <p class="qdone__title">Tudo certo, <span class="qdone__name"></span>!</p>
+        <p class="qdone__txt">Abrimos o WhatsApp com o seu resumo pronto. É só enviar a mensagem — nossa recepção responde em seguida.</p>
+        <div class="qdone__actions">
+          <a class="btn btn--sun qdone__wa" href="#" target="_blank" rel="noopener"><span>Ir para o WhatsApp</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button type="button" class="btn btn--ghost-ink qdone__redo"><span>Refazer formulário</span></button>
+        </div>
+      </div>
+
+      <div class="qnav">
+        <button type="button" class="qback">Voltar</button>
+        <button type="button" class="btn btn--ink qnext"><span>Continuar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
