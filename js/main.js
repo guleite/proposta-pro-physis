@@ -60,33 +60,27 @@
     };
     step();
   };
-  function heroIntro() {
-    if (isMobile()) { mobileHero(); return; }
-    if (reduce) { introDone = true; return; }
-    setTimeout(() => animateTo(68), 300);
-    setTimeout(() => animateTo(32), 1300);
-    setTimeout(() => { animateTo(50); introDone = true; }, 2300);
-  }
+  // o divisor fica parado em 50%; só se move enquanto é segurado
+  function heroIntro() { if (isMobile()) mobileHero(); }
   const fromEvent = (e) => {
     const r = stage.getBoundingClientRect();
     return ((e.clientX - r.left) / r.width) * 100;
   };
-  stage.addEventListener('pointerdown', (e) => {
-    if (isMobile() || e.target.closest('button,a')) return;
-    dragging = true; introDone = true;
-    handle.classList.add('drag');
-    animateTo(Math.max(4, Math.min(96, fromEvent(e))));
-  });
-  window.addEventListener('pointermove', (e) => {
+  handle.addEventListener('pointerdown', (e) => {
     if (isMobile()) return;
-    if (dragging) { animateTo(Math.max(4, Math.min(96, fromEvent(e)))); return; }
-    // segue o mouse suavemente quando passa pelo herói
-    if (introDone && e.target.closest && e.target.closest('.hero__stage')) {
-      const p = fromEvent(e);
-      animateTo(50 + (p - 50) * 0.35);
-    }
+    e.preventDefault();
+    dragging = true;
+    handle.classList.add('drag');
+    document.body.classList.add('dragging');
+    handle.setPointerCapture(e.pointerId);
   });
-  window.addEventListener('pointerup', () => { dragging = false; handle.classList.remove('drag'); });
+  handle.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    setPos(Math.max(4, Math.min(96, fromEvent(e))));
+  });
+  const endDrag = () => { dragging = false; handle.classList.remove('drag'); document.body.classList.remove('dragging'); };
+  handle.addEventListener('pointerup', endDrag);
+  handle.addEventListener('pointercancel', endDrag);
   handle.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowLeft') animateTo(target - 5);
     if (e.key === 'ArrowRight') animateTo(target + 5);
@@ -242,32 +236,58 @@
   };
 
   /* =========================================================
-     FISIOTERAPIA — acordeão + imagem que segue o cursor
+     FISIOTERAPIA — vitrine por abas com troca automática
      ========================================================= */
-  const float = $('.physio__float'), floatImg = $('img', float);
-  $$('.index__row').forEach(row => {
-    const btn = $('.index__btn', row);
-    btn.addEventListener('click', () => {
-      const open = !row.classList.contains('open');
-      $$('.index__row').forEach(r => { r.classList.remove('open'); $('.index__btn', r).setAttribute('aria-expanded', 'false'); });
-      row.classList.toggle('open', open);
-      btn.setAttribute('aria-expanded', open);
-    });
-    row.addEventListener('mouseenter', () => {
-      if (isMobile() || row.classList.contains('open')) return;
-      floatImg.src = row.dataset.img; float.classList.add('show');
-    });
-    row.addEventListener('mouseleave', () => float.classList.remove('show'));
-    btn.addEventListener('click', () => float.classList.remove('show'));
-  });
-  let fx = 0, fy = 0, tx = 0, ty = 0;
-  window.addEventListener('mousemove', (e) => { tx = e.clientX + 160; ty = e.clientY; });
-  const floatLoop = () => {
-    fx += (tx - fx) * 0.14; fy += (ty - fy) * 0.14;
-    float.style.left = fx + 'px'; float.style.top = fy + 'px';
-    requestAnimationFrame(floatLoop);
+  const PHYSIO = [
+    { desc: 'Entorses, fraturas, tendinites, bursites e lesões musculares. Avaliação funcional, terapia manual e exercícios terapêuticos para recuperar força e amplitude.', tags: ['Entorses', 'Tendinites', 'Fraturas', 'Lesões musculares'], detail: 'Dor no ombro, joelho ou quadril' },
+    { desc: 'Trata a origem das dores posturais com posturas ativas e alongamento global. Indicada para escoliose, hérnias, cervicalgia e tensão crônica.', tags: ['Escoliose', 'Cervicalgia', 'Hérnia de disco', 'Postura'], detail: 'RPG / postura' },
+    { desc: 'Incontinência urinária, preparo e recuperação pós-parto, dor pélvica e saúde íntima — com acolhimento, privacidade e sigilo.', tags: ['Incontinência', 'Gestação', 'Pós-parto', 'Dor pélvica'], detail: 'Fisioterapia pélvica' },
+    { desc: 'Preparo para a cirurgia e reabilitação depois dela — joelho, ombro, coluna e quadril — com metas claras a cada fase.', tags: ['LCA e menisco', 'Ombro', 'Prótese de quadril', 'Coluna'], detail: 'Pré ou pós-operatório' },
+    { desc: 'Lombalgia, ciatalgia e dores persistentes tratadas com terapia manual, educação em dor e exercício orientado.', tags: ['Lombalgia', 'Ciático', 'Dor crônica', 'Torcicolo'], detail: 'Dor na coluna' },
+    { desc: 'Planos de acompanhamento para fortalecer, prevenir recaídas e manter o corpo em dia depois da alta.', tags: ['Fortalecimento', 'Esporte', 'Prevenção', 'Manutenção'], detail: 'Lesão esportiva' }
+  ];
+  const ptabs = $('.ptabs'), ptabBtns = $$('.ptab'), pvs = $$('.pv');
+  let pIdx = 0, pTimer, pVisible = false;
+  const P_DUR = 7000;
+  ptabs.style.setProperty('--dur', P_DUR / 1000 + 's');
+  const setPhysio = (k) => {
+    if (k === pIdx) return;
+    const prev = pIdx; pIdx = k;
+    pvs.forEach((f, i) => { if (i !== k && i !== prev) f.classList.remove('is-on', 'is-out'); });
+    pvs[prev].classList.remove('is-on'); pvs[prev].classList.add('is-out');
+    pvs[k].classList.remove('is-out'); pvs[k].classList.add('is-on');
+    setTimeout(() => { if (pIdx !== prev) pvs[prev].classList.remove('is-out'); }, 1150);
+    ptabBtns.forEach((b, i) => { b.classList.toggle('is-on', i === k); b.setAttribute('aria-selected', i === k); });
+    const big = $('.physio__big'); big.textContent = String(k + 1).padStart(2, '0');
+    big.classList.remove('swap'); void big.offsetWidth; big.classList.add('swap');
+    $('.physio__cap').textContent = ptabBtns[k].querySelector('.ptab__t').textContent;
+    const d = PHYSIO[k];
+    $('.pdetail__desc').textContent = d.desc;
+    $('.pdetail__tags').innerHTML = d.tags.map(t => `<li>${t}</li>`).join('');
+    $('.pdetail__cta').dataset.detail = d.detail;
+    ['.pdetail__desc', '.pdetail__tags'].forEach(sel => { const el = $(sel); el.classList.remove('swap'); void el.offsetWidth; el.classList.add('swap'); });
   };
-  floatLoop();
+  const restartBar = () => {
+    const bar = ptabBtns[pIdx].querySelector('.ptab__bar b');
+    bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = '';
+  };
+  const runPhysio = () => {
+    clearInterval(pTimer);
+    restartBar();
+    if (!pVisible || reduce) return;
+    pTimer = setInterval(() => { setPhysio((pIdx + 1) % PHYSIO.length); restartBar(); }, P_DUR);
+  };
+  ptabBtns.forEach((b, i) => b.addEventListener('click', () => { setPhysio(i); runPhysio(); }));
+  ptabs.addEventListener('mouseenter', () => { if (isMobile()) return; ptabs.classList.add('paused'); clearInterval(pTimer); });
+  ptabs.addEventListener('mouseleave', () => { if (isMobile()) return; ptabs.classList.remove('paused'); runPhysio(); });
+  $('.pdetail__cta').dataset.detail = PHYSIO[0].detail;
+  new IntersectionObserver((e) => {
+    pVisible = e[0].isIntersecting;
+    ptabs.classList.toggle('paused', !pVisible);
+    if (pVisible) runPhysio(); else clearInterval(pTimer);
+  }, { threshold: .3 }).observe($('.physio__grid'));
+  const phasesIO = new IntersectionObserver((e) => { if (e[0].isIntersecting) { $('.phases__list').classList.add('in'); phasesIO.disconnect(); } }, { threshold: .4 });
+  phasesIO.observe($('.phases__list'));
 
   /* =========================================================
      DOMICILIAR — pontos do radar acendem
@@ -356,7 +376,7 @@
   layoutDeck();
 
   /* ---------- reveal ---------- */
-  $$('.physio__head, .index__row, .home__txt, .orbit__head, .years__body h2, .voices__score, .call h2, .visit__info > *, .map__head, .aesth__intro').forEach(el => el.setAttribute('data-reveal', ''));
+  $$('.physio__content > *:not(.ptabs):not(.pdetail), .phases__head, .home__txt, .orbit__head, .years__body h2, .voices__score, .call h2, .visit__info > *, .map__head, .aesth__intro').forEach(el => el.setAttribute('data-reveal', ''));
   const revIO = new IntersectionObserver((ents) => ents.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); revIO.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
   $$('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 0.07 + 's'; revIO.observe(el); });
 
